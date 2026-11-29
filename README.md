@@ -1,8 +1,8 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,100:00D4FF&height=200&section=header&text=Muhammad%20Afif&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Lead%20Developer%20%C2%B7%20Kuala%20Lumpur&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,100:00D4FF&height=200&section=header&text=Muhammad%20Afif&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Coffee-powered%20Developer%20%C2%B7%20Kuala%20Lumpur&descAlignY=58&descSize=18" width="100%"/>
 
 <p align="center">
   <a href="https://github.com/MuhdAfif98">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=A855F7&center=true&vCenter=true&width=650&lines=Full-stack+Lead+Developer+%F0%9F%9A%80;Laravel+%C2%B7+Livewire+%C2%B7+PostgreSQL;Mobile+apps+with+Capacitor+%F0%9F%93%B1;Server+hardening+%26+DevOps+%F0%9F%9B%A1%EF%B8%8F;Give+me+your+coffee+%E2%98%95" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=A855F7&center=true&vCenter=true&width=650&lines=Full-stack+Coffee-powered+Developer+%F0%9F%9A%80;Laravel+%C2%B7+Livewire+%C2%B7+PostgreSQL;Mobile+apps+with+Capacitor+%F0%9F%93%B1;Server+hardening+%26+DevOps+%F0%9F%9B%A1%EF%B8%8F;Give+me+your+coffee+%E2%98%95" alt="Typing SVG" />
   </a>
 </p>
 
