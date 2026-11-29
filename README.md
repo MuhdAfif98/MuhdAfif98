@@ -1,27 +1,64 @@
-# Hi, I'm Afif 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,100:00D4FF&height=200&section=header&text=Muhammad%20Afif&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Lead%20Developer%20%C2%B7%20Kuala%20Lumpur&descAlignY=58&descSize=18" width="100%"/>
 
-Lead Developer based in Kuala Lumpur. I build and run full-stack systems for government agencies and businesses, from the backend to the mobile app to the server it runs on.
+<p align="center">
+  <a href="https://github.com/MuhdAfif98">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=A855F7&center=true&vCenter=true&width=650&lines=Full-stack+Lead+Developer+%F0%9F%9A%80;Laravel+%C2%B7+Livewire+%C2%B7+PostgreSQL;Mobile+apps+with+Capacitor+%F0%9F%93%B1;Server+hardening+%26+DevOps+%F0%9F%9B%A1%EF%B8%8F;Give+me+your+coffee+%E2%98%95" alt="Typing SVG" />
+  </a>
+</p>
 
-- 🏛️ Systems for passenger screening, field operations tracking, public complaints and licensing, all running in production
-- 📱 I build mobile companion apps with Capacitor and Ionic React and ship them to Google Play and the App Store
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=MuhdAfif98&style=for-the-badge&color=7F00FF&label=PROFILE+VIEWS" />
+  <img src="https://img.shields.io/badge/Kuala%20Lumpur-MY-00D4FF?style=for-the-badge&logo=googlemaps&logoColor=white" />
+</p>
+
+## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> About me
+
+- 🏛️ I build and run production systems for government agencies and businesses: passenger screening, field operations tracking, public complaints and licensing
+- 📱 I ship mobile companion apps with Capacitor and Ionic React to Google Play and the App Store
 - 🛡️ I harden Linux servers (CIS / VAPT readiness), set up PostgreSQL failover and backups, and run monitoring
-- ☕ Give me your coffee
+- ⚡ Backend, mobile and DevOps across several live systems
+- ☕ Fuelled by coffee
 
-## Tech I work with
+## 🛠️ Tech stack
 
-**Backend:** PHP · Laravel · Livewire · Filament · PostgreSQL · Redis / Horizon
-**Frontend & mobile:** Tailwind CSS · Alpine.js · TypeScript · React · Ionic · Capacitor · Astro
-**Infra:** Ubuntu · nginx · Cloudflare · AWS (EC2, S3, SSM) · pgBackRest · restic · Uptime Kuma · Netdata
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=php,laravel,postgres,redis,mysql,js,ts,react,tailwind,astro,html,css&perline=12" />
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=ubuntu,linux,nginx,cloudflare,aws,docker,git,github,githubactions,vscode,figma,bash&perline=12" />
+</p>
 
-## Public repos
+<p align="center">
+  <img src="https://img.shields.io/badge/Livewire-FB70A9?style=flat-square&logo=livewire&logoColor=white" />
+  <img src="https://img.shields.io/badge/Filament-FDAE4B?style=flat-square&logoColor=white" />
+  <img src="https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&logo=capacitor&logoColor=white" />
+  <img src="https://img.shields.io/badge/Ionic-3880FF?style=flat-square&logo=ionic&logoColor=white" />
+  <img src="https://img.shields.io/badge/Alpine.js-8BC0D0?style=flat-square&logo=alpinedotjs&logoColor=black" />
+  <img src="https://img.shields.io/badge/Uptime%20Kuma-5CDD8B?style=flat-square&logo=uptimekuma&logoColor=white" />
+  <img src="https://img.shields.io/badge/Netdata-00AB44?style=flat-square&logo=netdata&logoColor=white" />
+</p>
 
-- [Codeigniter4-Shield-with-Tailwind-CSS](https://github.com/MuhdAfif98/Codeigniter4-Shield-with-Tailwind-CSS): CodeIgniter 4 auth starter with Shield and Tailwind
-- [Project-Management-System](https://github.com/MuhdAfif98/Project-Management-System)
-- [property-management-system](https://github.com/MuhdAfif98/property-management-system)
+## 📊 GitHub stats
 
-Most of my work is client code in private repositories.
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=MuhdAfif98&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MuhdAfif98&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" />
+</p>
 
-## Stats
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=MuhdAfif98&theme=tokyonight&hide_border=true" />
+</p>
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=MuhdAfif98&show_icons=true&count_private=true&hide_border=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MuhdAfif98&layout=compact&hide_border=true)
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=MuhdAfif98&theme=tokyo-night&hide_border=true&area=true" />
+</p>
+
+## 🐍 Contribution snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MuhdAfif98/MuhdAfif98/output/github-snake-dark.svg" />
+    <img alt="contribution snake" src="https://raw.githubusercontent.com/MuhdAfif98/MuhdAfif98/output/github-snake.svg" />
+  </picture>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,100:7F00FF&height=120&section=footer" width="100%"/>
