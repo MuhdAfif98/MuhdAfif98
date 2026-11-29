@@ -1,0 +1,24 @@
+name: WakaTime stats
+
+on:
+  schedule:
+    - cron: "30 18 * * *"
+  workflow_dispatch:
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    env:
+      HAS_KEY: ${{ secrets.WAKATIME_API_KEY != '' }}
+    steps:
+      # Skips quietly until the WAKATIME_API_KEY secret is set.
+      - if: env.HAS_KEY == 'true'
+        uses: athul/waka-readme@8539bedb8277066fc9fe1b47d1f9b108eb866494 # v0.3.1
+        with:
+          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
+          SHOW_TITLE: true
+          LANG_COUNT: 8
+          SHOW_TIME: true
